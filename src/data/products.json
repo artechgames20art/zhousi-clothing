@@ -1,0 +1,177 @@
+[
+  {
+    "page": 1,
+    "name": "180g CVC T-Shirt",
+    "sku": "DYL-MT01",
+    "price": 12.0,
+    "material": "Fabric ： 50% cotton 50% polyester"
+  },
+  {
+    "page": 2,
+    "name": "200g Combed Cotton T-shirt",
+    "sku": "DJL-79000",
+    "price": 16.5,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 3,
+    "name": "230g Combed Cotton T-shirt",
+    "sku": "DJL-XQ2300",
+    "price": 18.0,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 4,
+    "name": "300g Combed Cotton T-shirt",
+    "sku": "DJL-D300",
+    "price": 31.0,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 5,
+    "name": "260g Drop Shoulder T-shirt",
+    "sku": "DJL-D2601",
+    "price": 21.0,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 6,
+    "name": "220gDrop Shoulder Long Sleeve T-Shirt",
+    "sku": "CH-D18",
+    "price": 23.0,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 7,
+    "name": "230g Long Sleeve T-shirt",
+    "sku": "DJL-C2301",
+    "price": 23.1,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 8,
+    "name": "260g Long-sleeved off-shoulder autumn top",
+    "sku": "DJL-C2610",
+    "price": 26.1,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 9,
+    "name": "300g Air Cotton T-shirt",
+    "sku": "DJL-C25877",
+    "price": 49.0,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 10,
+    "name": "230g Sleeveless T-shirt",
+    "sku": "DJL-W2302",
+    "price": 18.5,
+    "material": "Material: 100% Cotton"
+  },
+  {
+    "page": 11,
+    "name": "230g Fleece Crew Neck Sweatshirt",
+    "sku": "MRS-DD020",
+    "price": 18.5,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 12,
+    "name": "330g Heavyweight Loose Hoodie",
+    "sku": "CH-D25",
+    "price": 31.0,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 13,
+    "name": "380g Heavyweight Fleece Hoodie",
+    "sku": "DJL-WY3801",
+    "price": 58.5,
+    "material": "Material: 85% Cotton, 15% Polyester"
+  },
+  {
+    "page": 14,
+    "name": "450g Fleece Lined Crew Neck Sweatshirt",
+    "sku": "CH-D15",
+    "price": 49.0,
+    "material": "Shell: 100% Cotton; Lining: 100% Polyester"
+  },
+  {
+    "page": 15,
+    "name": "500g Heavyweight Cashmere-Like Sweatshirt  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "sku": "MRS-M062",
+    "price": 58.0,
+    "material": ""
+  },
+  {
+    "page": 16,
+    "name": "230g Fleece Hoodie",
+    "sku": "MRS-DD020",
+    "price": 18.5,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 17,
+    "name": "330g Heavyweight Fleece Hoodie",
+    "sku": "CH-D24",
+    "price": 40.0,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 18,
+    "name": "380g Heavyweight Fleece Hoodie",
+    "sku": "DJL-WY3800",
+    "price": 74.0,
+    "material": "Material: 85% Cotton, 15% Polyester"
+  },
+  {
+    "page": 19,
+    "name": "450g Fleece Lined Hoodie",
+    "sku": "CH-D14",
+    "price": 61.0,
+    "material": "Shell: 100% Cotton; Lining: Silver Fox Velvet （ 100% Polyester ）"
+  },
+  {
+    "page": 20,
+    "name": "500g Cashmere-Like Hoodie  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "sku": "MRS-M063",
+    "price": 71.5,
+    "material": ""
+  },
+  {
+    "page": 21,
+    "name": "230g Fleece Hooded Jacket",
+    "sku": "MRS-DD023",
+    "price": 26.0,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 22,
+    "name": "330g Hooded Sweatshirt Jacket",
+    "sku": "CH-D33",
+    "price": 52.0,
+    "material": "Material: 100 % Polyester"
+  },
+  {
+    "page": 23,
+    "name": "350g Two-Way Zipper Fleece Jacket  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "sku": "MRS-M095",
+    "price": 69.0,
+    "material": ""
+  },
+  {
+    "page": 24,
+    "name": "500g Cashmere-Like Hooded Jacket  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "sku": "MRS-W060",
+    "price": 86.0,
+    "material": ""
+  },
+  {
+    "page": 25,
+    "name": "230g Fleece Cuffed Joggers",
+    "sku": "MRS-DD027",
+    "price": 23.0,
+    "material": "Material: 100 % Polyester"
+  }
+]
