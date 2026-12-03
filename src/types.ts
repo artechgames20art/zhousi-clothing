@@ -1,20 +1,34 @@
-export type Product = {
-  page: number;
-  name: string;
-  sku: string;
-  price: number | null;
-  material: string;
+export type ColorOption = {
+  name: string | null;
+  hex: string;
 };
 
-export type Category = 'All' | 'T-Shirt' | 'Sweatshirt' | 'Hoodie' | 'Jacket' | 'Joggers';
+export type Product = {
+  id: number;
+  name: string;
+  sku: string;
+  price: number;
+  fabric: string;
+  weight: number | null;
+  category: string;
+  categoryLabel: string;
+  colors: ColorOption[];
+  colorCount: number;
+  image: string;
+  swatchImage: string;
+  sizeChartImage: string;
+  sheetImage: string;
+};
 
-export function categorize(product: Product): Category {
-  const n = product.name.toLowerCase();
-  if (n.includes('jogger')) return 'Joggers';
-  if (n.includes('hooded jacket') || n.includes('zipper fleece jacket') || n.includes('hooded sweatshirt jacket')) return 'Jacket';
-  if (n.includes('hoodie')) return 'Hoodie';
-  if (n.includes('sweatshirt')) return 'Sweatshirt';
-  return 'T-Shirt';
-}
+export type CategoryKey = 'All' | 'T-Shirt' | 'Sweatshirt' | 'Hoodie' | 'Jacket' | 'Joggers';
 
-export const CATEGORIES: Category[] = ['All', 'T-Shirt', 'Sweatshirt', 'Hoodie', 'Jacket', 'Joggers'];
+export const CATEGORIES: CategoryKey[] = ['All', 'T-Shirt', 'Sweatshirt', 'Hoodie', 'Jacket', 'Joggers'];
+
+export const CATEGORY_LABEL: Record<CategoryKey, string> = {
+  All: 'All Products',
+  'T-Shirt': 'T-Shirts',
+  Sweatshirt: 'Sweatshirts',
+  Hoodie: 'Hoodies',
+  Jacket: 'Jackets',
+  Joggers: 'Joggers',
+};

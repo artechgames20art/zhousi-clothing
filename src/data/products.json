@@ -1,177 +1,3120 @@
 [
   {
-    "page": 1,
-    "name": "180g CVC T-Shirt",
-    "sku": "DYL-MT01",
-    "price": 12.0,
-    "material": "Fabric ： 50% cotton 50% polyester"
+    "id": 1,
+    "name": "180g Poly-Cotton T-Shirt",
+    "sku": "CMGY-CVC180",
+    "price": 14,
+    "fabric": "50% Cotton, 50% Polyester",
+    "weight": 180,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#1d1e33"
+      },
+      {
+        "name": null,
+        "hex": "#4e5b41"
+      },
+      {
+        "name": null,
+        "hex": "#1e3a84"
+      },
+      {
+        "name": null,
+        "hex": "#161616"
+      },
+      {
+        "name": null,
+        "hex": "#b7dc68"
+      },
+      {
+        "name": null,
+        "hex": "#1a8fc7"
+      },
+      {
+        "name": null,
+        "hex": "#5e3a91"
+      },
+      {
+        "name": null,
+        "hex": "#d33568"
+      },
+      {
+        "name": null,
+        "hex": "#e41f29"
+      },
+      {
+        "name": null,
+        "hex": "#d0d1d3"
+      },
+      {
+        "name": null,
+        "hex": "#f3dc52"
+      },
+      {
+        "name": null,
+        "hex": "#f8b2ca"
+      },
+      {
+        "name": null,
+        "hex": "#f7b1c9"
+      },
+      {
+        "name": null,
+        "hex": "#ff5e10"
+      },
+      {
+        "name": null,
+        "hex": "#f9b1c9"
+      }
+    ],
+    "colorCount": 16,
+    "image": "/products/p01.jpg",
+    "swatchImage": "/swatches/p01.jpg",
+    "sizeChartImage": "/sizecharts/p01.jpg",
+    "sheetImage": "/sheets/p01.jpg"
   },
   {
-    "page": 2,
+    "id": 2,
+    "name": "180g CVC T-Shirt",
+    "sku": "DYL-MT01",
+    "price": 12,
+    "fabric": "50% cotton 50% polyester",
+    "weight": 180,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ebebeb"
+      },
+      {
+        "name": null,
+        "hex": "#ebeae8"
+      },
+      {
+        "name": "灰色",
+        "hex": "#d0d0d0"
+      },
+      {
+        "name": null,
+        "hex": "#aaaaaa"
+      },
+      {
+        "name": null,
+        "hex": "#565d34"
+      },
+      {
+        "name": null,
+        "hex": "#211f20"
+      },
+      {
+        "name": "紫色",
+        "hex": "#aca298"
+      },
+      {
+        "name": "红色",
+        "hex": "#5b5b5b"
+      },
+      {
+        "name": null,
+        "hex": "#b5c2b9"
+      },
+      {
+        "name": null,
+        "hex": "#a6bac1"
+      },
+      {
+        "name": null,
+        "hex": "#eab0af"
+      },
+      {
+        "name": "黄色",
+        "hex": "#b89dd4"
+      },
+      {
+        "name": null,
+        "hex": "#ec7579"
+      },
+      {
+        "name": null,
+        "hex": "#ebb764"
+      },
+      {
+        "name": "黄色",
+        "hex": "#919191"
+      },
+      {
+        "name": null,
+        "hex": "#7c95ac"
+      },
+      {
+        "name": null,
+        "hex": "#cdcdcf"
+      },
+      {
+        "name": null,
+        "hex": "#f96024"
+      }
+    ],
+    "colorCount": 18,
+    "image": "/products/p02.jpg",
+    "swatchImage": "/swatches/p02.jpg",
+    "sizeChartImage": "/sizecharts/p02.jpg",
+    "sheetImage": "/sheets/p02.jpg"
+  },
+  {
+    "id": 3,
     "name": "200g Combed Cotton T-shirt",
     "sku": "DJL-79000",
     "price": 16.5,
-    "material": "Material: 100% Cotton"
+    "fabric": "100% Cotton",
+    "weight": 200,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#cc0605"
+      },
+      {
+        "name": null,
+        "hex": "#e21c1d"
+      },
+      {
+        "name": null,
+        "hex": "#f50f12"
+      },
+      {
+        "name": null,
+        "hex": "#be1415"
+      },
+      {
+        "name": null,
+        "hex": "#e05f28"
+      },
+      {
+        "name": null,
+        "hex": "#beb0a7"
+      },
+      {
+        "name": null,
+        "hex": "#aaaaaa"
+      },
+      {
+        "name": null,
+        "hex": "#402363"
+      },
+      {
+        "name": null,
+        "hex": "#252839"
+      },
+      {
+        "name": null,
+        "hex": "#202020"
+      },
+      {
+        "name": null,
+        "hex": "#3158b7"
+      },
+      {
+        "name": null,
+        "hex": "#434343"
+      },
+      {
+        "name": null,
+        "hex": "#6c1d20"
+      },
+      {
+        "name": null,
+        "hex": "#595d44"
+      },
+      {
+        "name": null,
+        "hex": "#1a9760"
+      },
+      {
+        "name": null,
+        "hex": "#adbccf"
+      },
+      {
+        "name": null,
+        "hex": "#eac4d3"
+      },
+      {
+        "name": null,
+        "hex": "#e4bc4a"
+      },
+      {
+        "name": null,
+        "hex": "#dddddd"
+      }
+    ],
+    "colorCount": 19,
+    "image": "/products/p03.jpg",
+    "swatchImage": "/swatches/p03.jpg",
+    "sizeChartImage": "/sizecharts/p03.jpg",
+    "sheetImage": "/sheets/p03.jpg"
   },
   {
-    "page": 3,
+    "id": 4,
     "name": "230g Combed Cotton T-shirt",
     "sku": "DJL-XQ2300",
-    "price": 18.0,
-    "material": "Material: 100% Cotton"
+    "price": 18,
+    "fabric": "100% Cotton",
+    "weight": 230,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#d4e5f7"
+      },
+      {
+        "name": null,
+        "hex": "#cddff7"
+      },
+      {
+        "name": null,
+        "hex": "#cfe0f2"
+      },
+      {
+        "name": null,
+        "hex": "#1b1f2b"
+      },
+      {
+        "name": null,
+        "hex": "#c4c8c9"
+      },
+      {
+        "name": null,
+        "hex": "#5d423b"
+      },
+      {
+        "name": null,
+        "hex": "#971829"
+      },
+      {
+        "name": null,
+        "hex": "#ab9683"
+      },
+      {
+        "name": null,
+        "hex": "#1a1b1f"
+      },
+      {
+        "name": null,
+        "hex": "#491d36"
+      },
+      {
+        "name": null,
+        "hex": "#b5cfcc"
+      },
+      {
+        "name": null,
+        "hex": "#d4d8d9"
+      },
+      {
+        "name": null,
+        "hex": "#f03061"
+      },
+      {
+        "name": null,
+        "hex": "#d11621"
+      },
+      {
+        "name": null,
+        "hex": "#2547a8"
+      },
+      {
+        "name": null,
+        "hex": "#ccddef"
+      },
+      {
+        "name": null,
+        "hex": "#eeb9c5"
+      },
+      {
+        "name": null,
+        "hex": "#e9ecf1"
+      },
+      {
+        "name": null,
+        "hex": "#f1c4bf"
+      },
+      {
+        "name": null,
+        "hex": "#f4e9d7"
+      },
+      {
+        "name": null,
+        "hex": "#facb49"
+      },
+      {
+        "name": null,
+        "hex": "#d3e4f6"
+      },
+      {
+        "name": null,
+        "hex": "#f8cd43"
+      },
+      {
+        "name": null,
+        "hex": "#d5e4f7"
+      }
+    ],
+    "colorCount": 24,
+    "image": "/products/p04.jpg",
+    "swatchImage": "/swatches/p04.jpg",
+    "sizeChartImage": "/sizecharts/p04.jpg",
+    "sheetImage": "/sheets/p04.jpg"
   },
   {
-    "page": 4,
+    "id": 5,
     "name": "300g Combed Cotton T-shirt",
     "sku": "DJL-D300",
-    "price": 31.0,
-    "material": "Material: 100% Cotton"
+    "price": 31,
+    "fabric": "100% Cotton",
+    "weight": 300,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#863641"
+      },
+      {
+        "name": null,
+        "hex": "#af8972"
+      },
+      {
+        "name": null,
+        "hex": "#917e60"
+      },
+      {
+        "name": null,
+        "hex": "#222222"
+      },
+      {
+        "name": null,
+        "hex": "#a07c64"
+      },
+      {
+        "name": null,
+        "hex": "#977762"
+      },
+      {
+        "name": null,
+        "hex": "#716f72"
+      },
+      {
+        "name": null,
+        "hex": "#e6e6e8"
+      },
+      {
+        "name": null,
+        "hex": "#6d4836"
+      }
+    ],
+    "colorCount": 9,
+    "image": "/products/p05.jpg",
+    "swatchImage": "/swatches/p05.jpg",
+    "sizeChartImage": "/sizecharts/p05.jpg",
+    "sheetImage": "/sheets/p05.jpg"
   },
   {
-    "page": 5,
+    "id": 6,
     "name": "260g Drop Shoulder T-shirt",
     "sku": "DJL-D2601",
-    "price": 21.0,
-    "material": "Material: 100% Cotton"
+    "price": 21,
+    "fabric": "100% Cotton",
+    "weight": 260,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#000000"
+      },
+      {
+        "name": null,
+        "hex": "#5c4540"
+      },
+      {
+        "name": null,
+        "hex": "#df3069"
+      },
+      {
+        "name": null,
+        "hex": "#d9d9d1"
+      },
+      {
+        "name": null,
+        "hex": "#202125"
+      },
+      {
+        "name": null,
+        "hex": "#661e36"
+      },
+      {
+        "name": null,
+        "hex": "#dbb3bc"
+      },
+      {
+        "name": null,
+        "hex": "#d5d9e2"
+      },
+      {
+        "name": null,
+        "hex": "#242537"
+      },
+      {
+        "name": null,
+        "hex": "#4f535e"
+      },
+      {
+        "name": null,
+        "hex": "#ced1d6"
+      },
+      {
+        "name": null,
+        "hex": "#bcd7f4"
+      }
+    ],
+    "colorCount": 12,
+    "image": "/products/p06.jpg",
+    "swatchImage": "/swatches/p06.jpg",
+    "sizeChartImage": "/sizecharts/p06.jpg",
+    "sheetImage": "/sheets/p06.jpg"
   },
   {
-    "page": 6,
+    "id": 7,
     "name": "220gDrop Shoulder Long Sleeve T-Shirt",
     "sku": "CH-D18",
-    "price": 23.0,
-    "material": "Material: 100% Cotton"
+    "price": 23,
+    "fabric": "100% Cotton",
+    "weight": 220,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#cfd1e0"
+      },
+      {
+        "name": null,
+        "hex": "#d3d5e4"
+      },
+      {
+        "name": null,
+        "hex": "#d4d5e7"
+      }
+    ],
+    "colorCount": 3,
+    "image": "/products/p07.jpg",
+    "swatchImage": "/swatches/p07.jpg",
+    "sizeChartImage": "/sizecharts/p07.jpg",
+    "sheetImage": "/sheets/p07.jpg"
   },
   {
-    "page": 7,
+    "id": 8,
     "name": "230g Long Sleeve T-shirt",
     "sku": "DJL-C2301",
     "price": 23.1,
-    "material": "Material: 100% Cotton"
+    "fabric": "100% Cotton",
+    "weight": 230,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e9e7db"
+      },
+      {
+        "name": null,
+        "hex": "#eae8db"
+      },
+      {
+        "name": null,
+        "hex": "#e0decf"
+      },
+      {
+        "name": null,
+        "hex": "#3f3a40"
+      },
+      {
+        "name": null,
+        "hex": "#211d1e"
+      },
+      {
+        "name": null,
+        "hex": "#dadbd6"
+      },
+      {
+        "name": null,
+        "hex": "#cfbeb6"
+      },
+      {
+        "name": null,
+        "hex": "#e6b7ad"
+      },
+      {
+        "name": null,
+        "hex": "#d7d5c9"
+      },
+      {
+        "name": null,
+        "hex": "#4a1a26"
+      },
+      {
+        "name": null,
+        "hex": "#efdec2"
+      },
+      {
+        "name": null,
+        "hex": "#abb9c6"
+      },
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      }
+    ],
+    "colorCount": 13,
+    "image": "/products/p08.jpg",
+    "swatchImage": "/swatches/p08.jpg",
+    "sizeChartImage": "/sizecharts/p08.jpg",
+    "sheetImage": "/sheets/p08.jpg"
   },
   {
-    "page": 8,
+    "id": 9,
     "name": "260g Long-sleeved off-shoulder autumn top",
     "sku": "DJL-C2610",
     "price": 26.1,
-    "material": "Material: 100% Cotton"
+    "fabric": "100% Cotton",
+    "weight": 260,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#e5e6eb"
+      },
+      {
+        "name": null,
+        "hex": "#dedce1"
+      },
+      {
+        "name": null,
+        "hex": "#e2e0e3"
+      },
+      {
+        "name": null,
+        "hex": "#e9e7e8"
+      }
+    ],
+    "colorCount": 5,
+    "image": "/products/p09.jpg",
+    "swatchImage": "/swatches/p09.jpg",
+    "sizeChartImage": "/sizecharts/p09.jpg",
+    "sheetImage": "/sheets/p09.jpg"
   },
   {
-    "page": 9,
+    "id": 10,
     "name": "300g Air Cotton T-shirt",
     "sku": "DJL-C25877",
-    "price": 49.0,
-    "material": "Material: 100% Cotton"
+    "price": 49,
+    "fabric": "100% Cotton",
+    "weight": 300,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e6e6e6"
+      },
+      {
+        "name": null,
+        "hex": "#e5e5e7"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#000000"
+      },
+      {
+        "name": null,
+        "hex": "#010101"
+      },
+      {
+        "name": null,
+        "hex": "#1f1d20"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p10.jpg",
+    "swatchImage": "/swatches/p10.jpg",
+    "sizeChartImage": "/sizecharts/p10.jpg",
+    "sheetImage": "/sheets/p10.jpg"
   },
   {
-    "page": 10,
+    "id": 11,
     "name": "230g Sleeveless T-shirt",
     "sku": "DJL-W2302",
     "price": 18.5,
-    "material": "Material: 100% Cotton"
+    "fabric": "100% Cotton",
+    "weight": 230,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#9ea38f"
+      },
+      {
+        "name": null,
+        "hex": "#664a3e"
+      },
+      {
+        "name": null,
+        "hex": "#1c1c1c"
+      },
+      {
+        "name": null,
+        "hex": "#5b2527"
+      },
+      {
+        "name": null,
+        "hex": "#28413b"
+      },
+      {
+        "name": null,
+        "hex": "#e7e5f2"
+      },
+      {
+        "name": null,
+        "hex": "#534e54"
+      },
+      {
+        "name": null,
+        "hex": "#bfbab7"
+      }
+    ],
+    "colorCount": 8,
+    "image": "/products/p11.jpg",
+    "swatchImage": "/swatches/p11.jpg",
+    "sizeChartImage": "/sizecharts/p11.jpg",
+    "sheetImage": "/sheets/p11.jpg"
   },
   {
-    "page": 11,
+    "id": 12,
     "name": "230g Fleece Crew Neck Sweatshirt",
     "sku": "MRS-DD020",
     "price": 18.5,
-    "material": "Material: 100 % Polyester"
+    "fabric": "100 % Polyester",
+    "weight": 230,
+    "category": "Sweatshirt",
+    "categoryLabel": "Sweatshirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#95efe3"
+      },
+      {
+        "name": null,
+        "hex": "#252525"
+      },
+      {
+        "name": "白色",
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#eeccca"
+      },
+      {
+        "name": null,
+        "hex": "#b69ed0"
+      }
+    ],
+    "colorCount": 5,
+    "image": "/products/p12.jpg",
+    "swatchImage": "/swatches/p12.jpg",
+    "sizeChartImage": "/sizecharts/p12.jpg",
+    "sheetImage": "/sheets/p12.jpg"
   },
   {
-    "page": 12,
+    "id": 13,
     "name": "330g Heavyweight Loose Hoodie",
     "sku": "CH-D25",
-    "price": 31.0,
-    "material": "Material: 100 % Polyester"
+    "price": 31,
+    "fabric": "100 % Polyester",
+    "weight": 330,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#efb8b3"
+      },
+      {
+        "name": null,
+        "hex": "#dc6f72"
+      },
+      {
+        "name": null,
+        "hex": "#dd6f70"
+      },
+      {
+        "name": null,
+        "hex": "#f9c8c3"
+      }
+    ],
+    "colorCount": 4,
+    "image": "/products/p13.jpg",
+    "swatchImage": "/swatches/p13.jpg",
+    "sizeChartImage": "/sizecharts/p13.jpg",
+    "sheetImage": "/sheets/p13.jpg"
   },
   {
-    "page": 13,
+    "id": 14,
     "name": "380g Heavyweight Fleece Hoodie",
     "sku": "DJL-WY3801",
     "price": 58.5,
-    "material": "Material: 85% Cotton, 15% Polyester"
+    "fabric": "85% Cotton, 15% Polyester",
+    "weight": 380,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#eeeeee"
+      },
+      {
+        "name": null,
+        "hex": "#e4e3ce"
+      },
+      {
+        "name": null,
+        "hex": "#eae8d3"
+      },
+      {
+        "name": null,
+        "hex": "#d8ca9b"
+      },
+      {
+        "name": null,
+        "hex": "#343537"
+      },
+      {
+        "name": null,
+        "hex": "#161616"
+      },
+      {
+        "name": null,
+        "hex": "#a7a8ac"
+      },
+      {
+        "name": null,
+        "hex": "#e9c3c0"
+      },
+      {
+        "name": null,
+        "hex": "#62422d"
+      },
+      {
+        "name": null,
+        "hex": "#323f36"
+      },
+      {
+        "name": null,
+        "hex": "#70131b"
+      },
+      {
+        "name": null,
+        "hex": "#292c3f"
+      },
+      {
+        "name": null,
+        "hex": "#dddfde"
+      },
+      {
+        "name": null,
+        "hex": "#adaa99"
+      },
+      {
+        "name": null,
+        "hex": "#b1d5ef"
+      },
+      {
+        "name": null,
+        "hex": "#dfe3e4"
+      },
+      {
+        "name": null,
+        "hex": "#ece9d6"
+      }
+    ],
+    "colorCount": 17,
+    "image": "/products/p14.jpg",
+    "swatchImage": "/swatches/p14.jpg",
+    "sizeChartImage": "/sizecharts/p14.jpg",
+    "sheetImage": "/sheets/p14.jpg"
   },
   {
-    "page": 14,
+    "id": 15,
     "name": "450g Fleece Lined Crew Neck Sweatshirt",
     "sku": "CH-D15",
-    "price": 49.0,
-    "material": "Shell: 100% Cotton; Lining: 100% Polyester"
+    "price": 49,
+    "fabric": "100% Cotton; Lining: 100% Polyester",
+    "weight": 450,
+    "category": "Sweatshirt",
+    "categoryLabel": "Sweatshirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#040807"
+      },
+      {
+        "name": null,
+        "hex": "#061f24"
+      },
+      {
+        "name": null,
+        "hex": "#0b4642"
+      }
+    ],
+    "colorCount": 3,
+    "image": "/products/p15.jpg",
+    "swatchImage": "/swatches/p15.jpg",
+    "sizeChartImage": "/sizecharts/p15.jpg",
+    "sheetImage": "/sheets/p15.jpg"
   },
   {
-    "page": 15,
-    "name": "500g Heavyweight Cashmere-Like Sweatshirt  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "id": 16,
+    "name": "500g Heavyweight Cashmere-Like Sweatshirt",
     "sku": "MRS-M062",
-    "price": 58.0,
-    "material": ""
+    "price": 58,
+    "fabric": "65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester Price ：￥ 58",
+    "weight": 500,
+    "category": "Sweatshirt",
+    "categoryLabel": "Sweatshirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ededed"
+      },
+      {
+        "name": null,
+        "hex": "#2e324f"
+      },
+      {
+        "name": null,
+        "hex": "#696a6c"
+      },
+      {
+        "name": null,
+        "hex": "#703f3a"
+      },
+      {
+        "name": null,
+        "hex": "#eae9ee"
+      },
+      {
+        "name": null,
+        "hex": "#22604b"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#f5e9d9"
+      },
+      {
+        "name": null,
+        "hex": "#7f002f"
+      },
+      {
+        "name": null,
+        "hex": "#cacbc6"
+      },
+      {
+        "name": null,
+        "hex": "#e0e1dc"
+      },
+      {
+        "name": null,
+        "hex": "#dfdfdd"
+      }
+    ],
+    "colorCount": 12,
+    "image": "/products/p16.jpg",
+    "swatchImage": "/swatches/p16.jpg",
+    "sizeChartImage": "/sizecharts/p16.jpg",
+    "sheetImage": "/sheets/p16.jpg"
   },
   {
-    "page": 16,
+    "id": 17,
     "name": "230g Fleece Hoodie",
     "sku": "MRS-DD020",
     "price": 18.5,
-    "material": "Material: 100 % Polyester"
+    "fabric": "100 % Polyester",
+    "weight": 230,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#f5f0f6"
+      },
+      {
+        "name": null,
+        "hex": "#edc7c6"
+      },
+      {
+        "name": null,
+        "hex": "#96f2e7"
+      },
+      {
+        "name": null,
+        "hex": "#ecedef"
+      },
+      {
+        "name": null,
+        "hex": "#232323"
+      },
+      {
+        "name": null,
+        "hex": "#af96d0"
+      },
+      {
+        "name": null,
+        "hex": "#edcbc9"
+      },
+      {
+        "name": null,
+        "hex": "#c57e78"
+      },
+      {
+        "name": null,
+        "hex": "#d9b3b2"
+      },
+      {
+        "name": null,
+        "hex": "#e9c5c5"
+      },
+      {
+        "name": null,
+        "hex": "#c47d77"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p17.jpg",
+    "swatchImage": "/swatches/p17.jpg",
+    "sizeChartImage": "/sizecharts/p17.jpg",
+    "sheetImage": "/sheets/p17.jpg"
   },
   {
-    "page": 17,
+    "id": 18,
     "name": "330g Heavyweight Fleece Hoodie",
     "sku": "CH-D24",
-    "price": 40.0,
-    "material": "Material: 100 % Polyester"
+    "price": 40,
+    "fabric": "100 % Polyester",
+    "weight": 330,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#aba8a3"
+      },
+      {
+        "name": null,
+        "hex": "#e7e4df"
+      },
+      {
+        "name": null,
+        "hex": "#b5ac9f"
+      }
+    ],
+    "colorCount": 3,
+    "image": "/products/p18.jpg",
+    "swatchImage": "/swatches/p18.jpg",
+    "sizeChartImage": "/sizecharts/p18.jpg",
+    "sheetImage": "/sheets/p18.jpg"
   },
   {
-    "page": 18,
+    "id": 19,
     "name": "380g Heavyweight Fleece Hoodie",
     "sku": "DJL-WY3800",
-    "price": 74.0,
-    "material": "Material: 85% Cotton, 15% Polyester"
+    "price": 74,
+    "fabric": "85% Cotton, 15% Polyester",
+    "weight": 380,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#191919"
+      },
+      {
+        "name": null,
+        "hex": "#aba897"
+      },
+      {
+        "name": null,
+        "hex": "#5c3d29"
+      },
+      {
+        "name": null,
+        "hex": "#38483d"
+      },
+      {
+        "name": null,
+        "hex": "#2a2f42"
+      },
+      {
+        "name": null,
+        "hex": "#dfe0e2"
+      },
+      {
+        "name": null,
+        "hex": "#dee0df"
+      },
+      {
+        "name": null,
+        "hex": "#a6a7ab"
+      },
+      {
+        "name": null,
+        "hex": "#363739"
+      },
+      {
+        "name": null,
+        "hex": "#e8c3bd"
+      },
+      {
+        "name": null,
+        "hex": "#7c1c27"
+      },
+      {
+        "name": null,
+        "hex": "#b4d6ef"
+      },
+      {
+        "name": null,
+        "hex": "#e1e2e4"
+      },
+      {
+        "name": null,
+        "hex": "#ebe9d4"
+      }
+    ],
+    "colorCount": 14,
+    "image": "/products/p19.jpg",
+    "swatchImage": "/swatches/p19.jpg",
+    "sizeChartImage": "/sizecharts/p19.jpg",
+    "sheetImage": "/sheets/p19.jpg"
   },
   {
-    "page": 19,
+    "id": 20,
     "name": "450g Fleece Lined Hoodie",
     "sku": "CH-D14",
-    "price": 61.0,
-    "material": "Shell: 100% Cotton; Lining: Silver Fox Velvet （ 100% Polyester ）"
+    "price": 61,
+    "fabric": "100% Cotton; Lining: Silver Fox Velvet （ 100% Polyester ）",
+    "weight": 450,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [],
+    "colorCount": 0,
+    "image": "/products/p20.jpg",
+    "swatchImage": "/swatches/p20.jpg",
+    "sizeChartImage": "/sizecharts/p20.jpg",
+    "sheetImage": "/sheets/p20.jpg"
   },
   {
-    "page": 20,
-    "name": "500g Cashmere-Like Hoodie  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "id": 21,
+    "name": "500g Cashmere-Like Hoodie",
     "sku": "MRS-M063",
     "price": 71.5,
-    "material": ""
+    "fabric": "65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester Price ：￥ 71.5",
+    "weight": 500,
+    "category": "Hoodie",
+    "categoryLabel": "Hoodies",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#3c3c3e"
+      },
+      {
+        "name": null,
+        "hex": "#020204"
+      },
+      {
+        "name": null,
+        "hex": "#37383a"
+      },
+      {
+        "name": null,
+        "hex": "#eae9ee"
+      },
+      {
+        "name": null,
+        "hex": "#2d6e58"
+      },
+      {
+        "name": null,
+        "hex": "#626365"
+      },
+      {
+        "name": null,
+        "hex": "#6f0128"
+      },
+      {
+        "name": null,
+        "hex": "#2e324f"
+      },
+      {
+        "name": null,
+        "hex": "#643627"
+      },
+      {
+        "name": null,
+        "hex": "#232323"
+      },
+      {
+        "name": null,
+        "hex": "#f4e8da"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p21.jpg",
+    "swatchImage": "/swatches/p21.jpg",
+    "sizeChartImage": "/sizecharts/p21.jpg",
+    "sheetImage": "/sheets/p21.jpg"
   },
   {
-    "page": 21,
+    "id": 22,
     "name": "230g Fleece Hooded Jacket",
     "sku": "MRS-DD023",
-    "price": 26.0,
-    "material": "Material: 100 % Polyester"
+    "price": 26,
+    "fabric": "100 % Polyester",
+    "weight": 230,
+    "category": "Jacket",
+    "categoryLabel": "Jackets",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#202020"
+      },
+      {
+        "name": null,
+        "hex": "#b093cd"
+      },
+      {
+        "name": null,
+        "hex": "#edebee"
+      },
+      {
+        "name": null,
+        "hex": "#e9c6c4"
+      },
+      {
+        "name": null,
+        "hex": "#e7e7e7"
+      },
+      {
+        "name": null,
+        "hex": "#ececec"
+      },
+      {
+        "name": null,
+        "hex": "#c5c5c5"
+      },
+      {
+        "name": null,
+        "hex": "#cccccc"
+      },
+      {
+        "name": null,
+        "hex": "#bfbfbf"
+      }
+    ],
+    "colorCount": 9,
+    "image": "/products/p22.jpg",
+    "swatchImage": "/swatches/p22.jpg",
+    "sizeChartImage": "/sizecharts/p22.jpg",
+    "sheetImage": "/sheets/p22.jpg"
   },
   {
-    "page": 22,
+    "id": 23,
     "name": "330g Hooded Sweatshirt Jacket",
     "sku": "CH-D33",
-    "price": 52.0,
-    "material": "Material: 100 % Polyester"
+    "price": 52,
+    "fabric": "100 % Polyester",
+    "weight": 330,
+    "category": "Jacket",
+    "categoryLabel": "Jackets",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#f6f2e7"
+      },
+      {
+        "name": null,
+        "hex": "#cbbc9b"
+      },
+      {
+        "name": null,
+        "hex": "#e0c995"
+      },
+      {
+        "name": null,
+        "hex": "#c5ab78"
+      },
+      {
+        "name": null,
+        "hex": "#efe3c9"
+      },
+      {
+        "name": null,
+        "hex": "#f1e6ca"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p23.jpg",
+    "swatchImage": "/swatches/p23.jpg",
+    "sizeChartImage": "/sizecharts/p23.jpg",
+    "sheetImage": "/sheets/p23.jpg"
   },
   {
-    "page": 23,
-    "name": "350g Two-Way Zipper Fleece Jacket  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "id": 24,
+    "name": "350g Two-Way Zipper Fleece Jacket",
     "sku": "MRS-M095",
-    "price": 69.0,
-    "material": ""
+    "price": 69,
+    "fabric": "65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester Price ：￥ 69",
+    "weight": 350,
+    "category": "Jacket",
+    "categoryLabel": "Jackets",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#1d1d1d"
+      },
+      {
+        "name": null,
+        "hex": "#8b212d"
+      },
+      {
+        "name": null,
+        "hex": "#474747"
+      },
+      {
+        "name": null,
+        "hex": "#142030"
+      },
+      {
+        "name": null,
+        "hex": "#8f908a"
+      },
+      {
+        "name": null,
+        "hex": "#e6e6e6"
+      },
+      {
+        "name": null,
+        "hex": "#f5eedc"
+      },
+      {
+        "name": null,
+        "hex": "#eceadd"
+      },
+      {
+        "name": null,
+        "hex": "#f3f0e1"
+      },
+      {
+        "name": null,
+        "hex": "#f2f1dc"
+      }
+    ],
+    "colorCount": 10,
+    "image": "/products/p24.jpg",
+    "swatchImage": "/swatches/p24.jpg",
+    "sizeChartImage": "/sizecharts/p24.jpg",
+    "sheetImage": "/sheets/p24.jpg"
   },
   {
-    "page": 24,
-    "name": "500g Cashmere-Like Hooded Jacket  Shell: 65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester",
+    "id": 25,
+    "name": "500g Cashmere-Like Hooded Jacket",
     "sku": "MRS-W060",
-    "price": 86.0,
-    "material": ""
+    "price": 86,
+    "fabric": "65.2% Cotton, 34.8% Polyester; Lining: 100% Polyester Price ：￥ 86",
+    "weight": 500,
+    "category": "Jacket",
+    "categoryLabel": "Jackets",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#1c1c1c"
+      },
+      {
+        "name": null,
+        "hex": "#182133"
+      },
+      {
+        "name": null,
+        "hex": "#f0e9d6"
+      },
+      {
+        "name": null,
+        "hex": "#e9e9eb"
+      },
+      {
+        "name": null,
+        "hex": "#d3c9b2"
+      },
+      {
+        "name": null,
+        "hex": "#cbb993"
+      },
+      {
+        "name": null,
+        "hex": "#efe9d3"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p25.jpg",
+    "swatchImage": "/swatches/p25.jpg",
+    "sizeChartImage": "/sizecharts/p25.jpg",
+    "sheetImage": "/sheets/p25.jpg"
   },
   {
-    "page": 25,
+    "id": 26,
     "name": "230g Fleece Cuffed Joggers",
     "sku": "MRS-DD027",
-    "price": 23.0,
-    "material": "Material: 100 % Polyester"
+    "price": 23,
+    "fabric": "100 % Polyester",
+    "weight": 230,
+    "category": "Joggers",
+    "categoryLabel": "Joggers",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#cfa6a2"
+      },
+      {
+        "name": null,
+        "hex": "#ececec"
+      },
+      {
+        "name": null,
+        "hex": "#eeeeee"
+      },
+      {
+        "name": null,
+        "hex": "#292929"
+      },
+      {
+        "name": null,
+        "hex": "#efccca"
+      },
+      {
+        "name": null,
+        "hex": "#bca5dd"
+      },
+      {
+        "name": null,
+        "hex": "#e0e0e0"
+      },
+      {
+        "name": null,
+        "hex": "#94f2e4"
+      }
+    ],
+    "colorCount": 8,
+    "image": "/products/p26.jpg",
+    "swatchImage": "/swatches/p26.jpg",
+    "sizeChartImage": "/sizecharts/p26.jpg",
+    "sheetImage": "/sheets/p26.jpg"
+  },
+  {
+    "id": 27,
+    "name": "Boxy Heavyweight Tee",
+    "sku": "SZ-2980",
+    "price": 46.1,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": "white",
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": "Black",
+        "hex": "#161616"
+      },
+      {
+        "name": "Washed black",
+        "hex": "#252527"
+      },
+      {
+        "name": "Apricot",
+        "hex": "#eee6dc"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p27.jpg",
+    "swatchImage": "/swatches/p27.jpg",
+    "sizeChartImage": "/sizecharts/p27.jpg",
+    "sheetImage": "/sheets/p27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "Combed Cotton Tee",
+    "sku": "CH-A15",
+    "price": 38.4,
+    "fabric": "73.31% cotton, 26.69% DuPont Solona",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ededed"
+      },
+      {
+        "name": null,
+        "hex": "#ebebeb"
+      },
+      {
+        "name": null,
+        "hex": "#465665"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      }
+    ],
+    "colorCount": 5,
+    "image": "/products/p28.jpg",
+    "swatchImage": "/swatches/p28.jpg",
+    "sizeChartImage": "/sizecharts/p28.jpg",
+    "sheetImage": "/sheets/p28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "Combed Cotton Tee",
+    "sku": "CH-A18",
+    "price": 32.3,
+    "fabric": "73.31% cotton, 26.69% DuPont Solona",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e8e8e8"
+      },
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#1a1c1b"
+      },
+      {
+        "name": "Nude Pink",
+        "hex": "#f1cfdf"
+      },
+      {
+        "name": null,
+        "hex": "#dfe0e2"
+      },
+      {
+        "name": null,
+        "hex": "#bcbdc1"
+      },
+      {
+        "name": "Military Green",
+        "hex": "#24352b"
+      },
+      {
+        "name": "3 Beige",
+        "hex": "#aea09d"
+      },
+      {
+        "name": "Klein Blue",
+        "hex": "#afccec"
+      },
+      {
+        "name": null,
+        "hex": "#1f3581"
+      },
+      {
+        "name": null,
+        "hex": "#550c15"
+      },
+      {
+        "name": null,
+        "hex": "#f4e0a5"
+      },
+      {
+        "name": null,
+        "hex": "#efe8d8"
+      },
+      {
+        "name": null,
+        "hex": "#bfd9cc"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#ededf9"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 17,
+    "image": "/products/p29.jpg",
+    "swatchImage": "/swatches/p29.jpg",
+    "sizeChartImage": "/sizecharts/p29.jpg",
+    "sheetImage": "/sheets/p29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "Pure Cotton Tee",
+    "sku": "CH-Q2100",
+    "price": 19.2,
+    "fabric": "pure cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#eeeeee"
+      },
+      {
+        "name": null,
+        "hex": "#2d342c"
+      },
+      {
+        "name": null,
+        "hex": "#eabfc9"
+      },
+      {
+        "name": null,
+        "hex": "#dee4e4"
+      },
+      {
+        "name": null,
+        "hex": "#9e5922"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p30.jpg",
+    "swatchImage": "/swatches/p30.jpg",
+    "sizeChartImage": "/sizecharts/p30.jpg",
+    "sheetImage": "/sheets/p30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "Pure Cotton Tee",
+    "sku": "BYB-0001",
+    "price": 20.8,
+    "fabric": "99.9% pure cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e7e7e7"
+      },
+      {
+        "name": null,
+        "hex": "#f3f0f7"
+      },
+      {
+        "name": null,
+        "hex": "#320f61"
+      },
+      {
+        "name": "Royal Blue",
+        "hex": "#273947"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": "Light Pink",
+        "hex": "#b4c2c3"
+      },
+      {
+        "name": "Daisy Yellow",
+        "hex": "#93a0b1"
+      },
+      {
+        "name": "Purple",
+        "hex": "#10c179"
+      },
+      {
+        "name": "Purple",
+        "hex": "#566a49"
+      },
+      {
+        "name": "Purple",
+        "hex": "#4e1485"
+      },
+      {
+        "name": null,
+        "hex": "#0c0e0b"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#d6c3b4"
+      },
+      {
+        "name": null,
+        "hex": "#b9e8f8"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      },
+      {
+        "name": null,
+        "hex": "#93c6fd"
+      },
+      {
+        "name": "Daisy Yellow",
+        "hex": "#fedb43"
+      }
+    ],
+    "colorCount": 16,
+    "image": "/products/p31.jpg",
+    "swatchImage": "/swatches/p31.jpg",
+    "sizeChartImage": "/sizecharts/p31.jpg",
+    "sheetImage": "/sheets/p31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "Cotton Tee",
+    "sku": "MLD-8009",
+    "price": 35.4,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#fef3df"
+      },
+      {
+        "name": null,
+        "hex": "#aaf3ea"
+      },
+      {
+        "name": null,
+        "hex": "#5a5051"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#f7f4ef"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p32.jpg",
+    "swatchImage": "/swatches/p32.jpg",
+    "sizeChartImage": "/sizecharts/p32.jpg",
+    "sheetImage": "/sheets/p32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "Polyester Tee",
+    "sku": "HL-ZSY1017",
+    "price": 18.5,
+    "fabric": "100% polyester fiber",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e1e1e1"
+      },
+      {
+        "name": null,
+        "hex": "#485e51"
+      },
+      {
+        "name": null,
+        "hex": "#191919"
+      },
+      {
+        "name": null,
+        "hex": "#1d2043"
+      },
+      {
+        "name": "Pea Green",
+        "hex": "#8ba798"
+      },
+      {
+        "name": "Light Blue",
+        "hex": "#83a5be"
+      },
+      {
+        "name": "Light Green Light",
+        "hex": "#d1e1d7"
+      },
+      {
+        "name": "White Light",
+        "hex": "#eeeeec"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 10,
+    "image": "/products/p33.jpg",
+    "swatchImage": "/swatches/p33.jpg",
+    "sizeChartImage": "/sizecharts/p33.jpg",
+    "sheetImage": "/sheets/p33.jpg"
+  },
+  {
+    "id": 34,
+    "name": "Cotton Tee",
+    "sku": "DVN-124A20",
+    "price": 22.3,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#eaeaea"
+      },
+      {
+        "name": null,
+        "hex": "#9ba59a"
+      },
+      {
+        "name": null,
+        "hex": "#e2e3e5"
+      },
+      {
+        "name": "Khaki Sage",
+        "hex": "#dbd3c9"
+      },
+      {
+        "name": "Sage Green",
+        "hex": "#d2d3cd"
+      },
+      {
+        "name": "Black Seagull",
+        "hex": "#2a2a2a"
+      },
+      {
+        "name": null,
+        "hex": "#5f5e63"
+      },
+      {
+        "name": null,
+        "hex": "#eaebed"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 10,
+    "image": "/products/p34.jpg",
+    "swatchImage": "/swatches/p34.jpg",
+    "sizeChartImage": "/sizecharts/p34.jpg",
+    "sheetImage": "/sheets/p34.jpg"
+  },
+  {
+    "id": 35,
+    "name": "Performance Tee",
+    "sku": "SY-R389",
+    "price": 26.2,
+    "fabric": "100% polyester fiber",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#d2d2d2"
+      },
+      {
+        "name": null,
+        "hex": "#eff0eb"
+      },
+      {
+        "name": "Black/Front",
+        "hex": "#2a2b2f"
+      },
+      {
+        "name": "Naby Blue/Front",
+        "hex": "#1f3d59"
+      },
+      {
+        "name": "Cloud Gray/Front",
+        "hex": "#e8e8e8"
+      },
+      {
+        "name": "Cloud Gray/Back",
+        "hex": "#e3e3e3"
+      },
+      {
+        "name": "China Red/Front",
+        "hex": "#ef2940"
+      },
+      {
+        "name": null,
+        "hex": "#92bfd6"
+      },
+      {
+        "name": "‘White/Front",
+        "hex": "#f2f2f0"
+      },
+      {
+        "name": "Lemon Yellow/Front",
+        "hex": "#ebf853"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p35.jpg",
+    "swatchImage": "/swatches/p35.jpg",
+    "sizeChartImage": "/sizecharts/p35.jpg",
+    "sheetImage": "/sheets/p35.jpg"
+  },
+  {
+    "id": 36,
+    "name": "Performance Tee",
+    "sku": "SY-R401",
+    "price": 29.2,
+    "fabric": "100% polyester fiber",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e3dd47"
+      },
+      {
+        "name": null,
+        "hex": "#e7e53b"
+      },
+      {
+        "name": "Castle Gray/Front",
+        "hex": "#4e5255"
+      },
+      {
+        "name": null,
+        "hex": "#cbade9"
+      },
+      {
+        "name": "Naby Blue/Front",
+        "hex": "#1c2a47"
+      },
+      {
+        "name": "Pure White/Front",
+        "hex": "#f2f2f0"
+      },
+      {
+        "name": "Basic Black",
+        "hex": "#242623"
+      },
+      {
+        "name": null,
+        "hex": "#a3deda"
+      },
+      {
+        "name": "Lemon Yellow/Front",
+        "hex": "#e9fc48"
+      },
+      {
+        "name": "China Red/Front",
+        "hex": "#e52032"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p36.jpg",
+    "swatchImage": "/swatches/p36.jpg",
+    "sizeChartImage": "/sizecharts/p36.jpg",
+    "sheetImage": "/sheets/p36.jpg"
+  },
+  {
+    "id": 37,
+    "name": "Stretch Cotton Tee",
+    "sku": "MLD-8001",
+    "price": 32.3,
+    "fabric": "95% cotton and 5% Spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ededed"
+      },
+      {
+        "name": null,
+        "hex": "#090c2f"
+      },
+      {
+        "name": null,
+        "hex": "#2e3590"
+      },
+      {
+        "name": null,
+        "hex": "#eaa51c"
+      },
+      {
+        "name": null,
+        "hex": "#16151b"
+      },
+      {
+        "name": null,
+        "hex": "#1d1b31"
+      },
+      {
+        "name": null,
+        "hex": "#e95f1e"
+      },
+      {
+        "name": null,
+        "hex": "#248bce"
+      },
+      {
+        "name": null,
+        "hex": "#babbbf"
+      },
+      {
+        "name": null,
+        "hex": "#ebeaef"
+      },
+      {
+        "name": null,
+        "hex": "#f5bad0"
+      },
+      {
+        "name": null,
+        "hex": "#b4d35c"
+      },
+      {
+        "name": null,
+        "hex": "#222222"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 14,
+    "image": "/products/p37.jpg",
+    "swatchImage": "/swatches/p37.jpg",
+    "sizeChartImage": "/sizecharts/p37.jpg",
+    "sheetImage": "/sheets/p37.jpg"
+  },
+  {
+    "id": 38,
+    "name": "Silky Cotton Tee",
+    "sku": "MLD-8002",
+    "price": 35.4,
+    "fabric": "100% silky cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#efefef"
+      },
+      {
+        "name": null,
+        "hex": "#d80c18"
+      },
+      {
+        "name": null,
+        "hex": "#1f1d2a"
+      },
+      {
+        "name": null,
+        "hex": "#dc2237"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p38.jpg",
+    "swatchImage": "/swatches/p38.jpg",
+    "sizeChartImage": "/sizecharts/p38.jpg",
+    "sheetImage": "/sheets/p38.jpg"
+  },
+  {
+    "id": 39,
+    "name": "Poly Blend Tee",
+    "sku": "XYD-9101",
+    "price": 35.4,
+    "fabric": "74% cotton, 26% polyester fiber",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#191d38"
+      },
+      {
+        "name": null,
+        "hex": "#cbc9d4"
+      },
+      {
+        "name": null,
+        "hex": "#4b515f"
+      },
+      {
+        "name": "Grayish Pink",
+        "hex": "#cd7a84"
+      },
+      {
+        "name": "Dark Blue",
+        "hex": "#282746"
+      },
+      {
+        "name": null,
+        "hex": "#25749d"
+      },
+      {
+        "name": null,
+        "hex": "#6fa09d"
+      },
+      {
+        "name": "Black",
+        "hex": "#151618"
+      },
+      {
+        "name": "Patina Green",
+        "hex": "#1b3b6a"
+      },
+      {
+        "name": null,
+        "hex": "#94b2d8"
+      },
+      {
+        "name": null,
+        "hex": "#263cac"
+      },
+      {
+        "name": null,
+        "hex": "#536490"
+      },
+      {
+        "name": "Bright Red",
+        "hex": "#e01721"
+      },
+      {
+        "name": null,
+        "hex": "#eeecf7"
+      },
+      {
+        "name": null,
+        "hex": "#e3b4be"
+      },
+      {
+        "name": null,
+        "hex": "#edebf6"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 17,
+    "image": "/products/p39.jpg",
+    "swatchImage": "/swatches/p39.jpg",
+    "sizeChartImage": "/sizecharts/p39.jpg",
+    "sheetImage": "/sheets/p39.jpg"
+  },
+  {
+    "id": 40,
+    "name": "Spandex Tee",
+    "sku": "SY-R391",
+    "price": 40,
+    "fabric": "82.5% polyester fiber, 17.5% spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ededed"
+      },
+      {
+        "name": null,
+        "hex": "#c0bdae"
+      },
+      {
+        "name": "Basic Black/Front",
+        "hex": "#232323"
+      },
+      {
+        "name": "Castle Gray/Front",
+        "hex": "#42453e"
+      },
+      {
+        "name": "Ivy Green/Front",
+        "hex": "#8aa28c"
+      },
+      {
+        "name": null,
+        "hex": "#d5d3c7"
+      },
+      {
+        "name": "Pure White/Front",
+        "hex": "#f2f2f0"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p40.jpg",
+    "swatchImage": "/swatches/p40.jpg",
+    "sizeChartImage": "/sizecharts/p40.jpg",
+    "sheetImage": "/sheets/p40.jpg"
+  },
+  {
+    "id": 41,
+    "name": "AB Cotton Tee",
+    "sku": "HL-ZSY1001",
+    "price": 14.3,
+    "fabric": "100% AB cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": "Sapphire blue viridis",
+        "hex": "#1b1b1b"
+      },
+      {
+        "name": null,
+        "hex": "#e3d960"
+      },
+      {
+        "name": null,
+        "hex": "#e8e9ed"
+      },
+      {
+        "name": "hole Sapphire blue",
+        "hex": "#b4b8c4"
+      },
+      {
+        "name": null,
+        "hex": "#e91b5b"
+      },
+      {
+        "name": null,
+        "hex": "#bdd16e"
+      },
+      {
+        "name": null,
+        "hex": "#0288c7"
+      },
+      {
+        "name": null,
+        "hex": "#027d47"
+      },
+      {
+        "name": "Yellow",
+        "hex": "#f1bdc2"
+      },
+      {
+        "name": null,
+        "hex": "#d51220"
+      },
+      {
+        "name": null,
+        "hex": "#033d91"
+      },
+      {
+        "name": null,
+        "hex": "#fc7a02"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 14,
+    "image": "/products/p41.jpg",
+    "swatchImage": "/swatches/p41.jpg",
+    "sizeChartImage": "/sizecharts/p41.jpg",
+    "sheetImage": "/sheets/p41.jpg"
+  },
+  {
+    "id": 42,
+    "name": "Kids Cotton Tee",
+    "sku": "DYL-013",
+    "price": 13,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#eaeaea"
+      },
+      {
+        "name": "black",
+        "hex": "#191919"
+      },
+      {
+        "name": null,
+        "hex": "#decfe6"
+      },
+      {
+        "name": null,
+        "hex": "#eff0f2"
+      },
+      {
+        "name": "light 1 green",
+        "hex": "#cee6d0"
+      },
+      {
+        "name": null,
+        "hex": "#e8222f"
+      },
+      {
+        "name": null,
+        "hex": "#cedfef"
+      },
+      {
+        "name": null,
+        "hex": "#eeecd7"
+      },
+      {
+        "name": "pink",
+        "hex": "#ebc8cf"
+      },
+      {
+        "name": null,
+        "hex": "#e7dfd4"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p42.jpg",
+    "swatchImage": "/swatches/p42.jpg",
+    "sizeChartImage": "/sizecharts/p42.jpg",
+    "sheetImage": "/sheets/p42.jpg"
+  },
+  {
+    "id": 43,
+    "name": "Pure Cotton Tee",
+    "sku": "BYB-0009",
+    "price": 19.7,
+    "fabric": "99.9% pure cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e8e8e8"
+      },
+      {
+        "name": null,
+        "hex": "#c8ccd5"
+      },
+      {
+        "name": null,
+        "hex": "#adbfc9"
+      },
+      {
+        "name": null,
+        "hex": "#1c2c4e"
+      },
+      {
+        "name": null,
+        "hex": "#8bb85d"
+      },
+      {
+        "name": null,
+        "hex": "#d40112"
+      },
+      {
+        "name": "Sky Blue",
+        "hex": "#f5ecdf"
+      },
+      {
+        "name": null,
+        "hex": "#d3ebf7"
+      },
+      {
+        "name": null,
+        "hex": "#16191e"
+      },
+      {
+        "name": "Royal Blue",
+        "hex": "#f0f1f3"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": "Gold Military Green",
+        "hex": "#fec400"
+      },
+      {
+        "name": null,
+        "hex": "#ffe1e9"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      },
+      {
+        "name": null,
+        "hex": "#a0d7f6"
+      }
+    ],
+    "colorCount": 15,
+    "image": "/products/p43.jpg",
+    "swatchImage": "/swatches/p43.jpg",
+    "sizeChartImage": "/sizecharts/p43.jpg",
+    "sheetImage": "/sheets/p43.jpg"
+  },
+  {
+    "id": 44,
+    "name": "Polyester Tee",
+    "sku": "SJ-7170",
+    "price": 30.8,
+    "fabric": "100% polyester fiber",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#ececec"
+      },
+      {
+        "name": null,
+        "hex": "#c5d6e6"
+      },
+      {
+        "name": null,
+        "hex": "#728492"
+      },
+      {
+        "name": null,
+        "hex": "#8dabb5"
+      },
+      {
+        "name": null,
+        "hex": "#afcdd5"
+      },
+      {
+        "name": null,
+        "hex": "#c3d4e4"
+      },
+      {
+        "name": null,
+        "hex": "#575c5f"
+      },
+      {
+        "name": null,
+        "hex": "#dfdee3"
+      },
+      {
+        "name": null,
+        "hex": "#393a35"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p44.jpg",
+    "swatchImage": "/swatches/p44.jpg",
+    "sizeChartImage": "/sizecharts/p44.jpg",
+    "sheetImage": "/sheets/p44.jpg"
+  },
+  {
+    "id": 45,
+    "name": "Cotton Poly Tee",
+    "sku": "SJ-7720",
+    "price": 40,
+    "fabric": "68% cotton, 26% polyester fiber, 6% spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e2e3dd"
+      },
+      {
+        "name": null,
+        "hex": "#efefef"
+      },
+      {
+        "name": null,
+        "hex": "#a0a3a8"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      }
+    ],
+    "colorCount": 4,
+    "image": "/products/p45.jpg",
+    "swatchImage": "/swatches/p45.jpg",
+    "sizeChartImage": "/sizecharts/p45.jpg",
+    "sheetImage": "/sheets/p45.jpg"
+  },
+  {
+    "id": 46,
+    "name": "Cotton Poly Tee",
+    "sku": "SJ-7701",
+    "price": 41.5,
+    "fabric": "68% cotton, 26% polyester fiber, 6% spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e7e7e7"
+      },
+      {
+        "name": null,
+        "hex": "#adaca8"
+      },
+      {
+        "name": null,
+        "hex": "#2a2b30"
+      },
+      {
+        "name": null,
+        "hex": "#babbbf"
+      },
+      {
+        "name": null,
+        "hex": "#757249"
+      },
+      {
+        "name": null,
+        "hex": "#a27554"
+      },
+      {
+        "name": null,
+        "hex": "#e9ebea"
+      },
+      {
+        "name": null,
+        "hex": "#e8e6d9"
+      },
+      {
+        "name": null,
+        "hex": "#662c38"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      },
+      {
+        "name": null,
+        "hex": "#1d1d1d"
+      }
+    ],
+    "colorCount": 12,
+    "image": "/products/p46.jpg",
+    "swatchImage": "/swatches/p46.jpg",
+    "sizeChartImage": "/sizecharts/p46.jpg",
+    "sheetImage": "/sheets/p46.jpg"
+  },
+  {
+    "id": 47,
+    "name": "Soft Blend Tee",
+    "sku": "SJ-7718",
+    "price": 43,
+    "fabric": "60% cotton, 35% polyester fiber, 5% spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#e6e6e6"
+      },
+      {
+        "name": null,
+        "hex": "#d4d7e0"
+      },
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#1f1e23"
+      },
+      {
+        "name": null,
+        "hex": "#7c7984"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p47.jpg",
+    "swatchImage": "/swatches/p47.jpg",
+    "sizeChartImage": "/sizecharts/p47.jpg",
+    "sheetImage": "/sheets/p47.jpg"
+  },
+  {
+    "id": 48,
+    "name": "Soft Blend Tee",
+    "sku": "SJ-7702",
+    "price": 44.6,
+    "fabric": "60% cotton, 35% polyester fiber, 5% spandex",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#efefef"
+      },
+      {
+        "name": null,
+        "hex": "#c9cacf"
+      },
+      {
+        "name": null,
+        "hex": "#1d1b20"
+      },
+      {
+        "name": null,
+        "hex": "#c5c8d1"
+      },
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p48.jpg",
+    "swatchImage": "/swatches/p48.jpg",
+    "sizeChartImage": "/sizecharts/p48.jpg",
+    "sheetImage": "/sheets/p48.jpg"
+  },
+  {
+    "id": 49,
+    "name": "Cotton Tee",
+    "sku": "SJ-7717",
+    "price": 44.6,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#efeef3"
+      },
+      {
+        "name": null,
+        "hex": "#19191b"
+      },
+      {
+        "name": null,
+        "hex": "#654431"
+      },
+      {
+        "name": null,
+        "hex": "#ddddd1"
+      },
+      {
+        "name": null,
+        "hex": "#e4e8f3"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 7,
+    "image": "/products/p49.jpg",
+    "swatchImage": "/swatches/p49.jpg",
+    "sizeChartImage": "/sizecharts/p49.jpg",
+    "sheetImage": "/sheets/p49.jpg"
+  },
+  {
+    "id": 50,
+    "name": "Washed Cotton Tee",
+    "sku": "CL-A23012",
+    "price": 27.7,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#837e84"
+      },
+      {
+        "name": null,
+        "hex": "#343436"
+      },
+      {
+        "name": null,
+        "hex": "#525043"
+      },
+      {
+        "name": null,
+        "hex": "#60c1ae"
+      },
+      {
+        "name": null,
+        "hex": "#8e6e57"
+      },
+      {
+        "name": null,
+        "hex": "#7b3849"
+      },
+      {
+        "name": null,
+        "hex": "#ebe2dd"
+      },
+      {
+        "name": null,
+        "hex": "#b498c1"
+      },
+      {
+        "name": null,
+        "hex": "#5c6d99"
+      },
+      {
+        "name": null,
+        "hex": "#c2dbd8"
+      },
+      {
+        "name": null,
+        "hex": "#fea0d2"
+      },
+      {
+        "name": null,
+        "hex": "#232323"
+      },
+      {
+        "name": null,
+        "hex": "#b4d6fb"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 14,
+    "image": "/products/p50.jpg",
+    "swatchImage": "/swatches/p50.jpg",
+    "sizeChartImage": "/sizecharts/p50.jpg",
+    "sheetImage": "/sheets/p50.jpg"
+  },
+  {
+    "id": 51,
+    "name": "Washed Cotton Tee",
+    "sku": "CL-J23025",
+    "price": 28.5,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#9f71a0"
+      },
+      {
+        "name": null,
+        "hex": "#979797"
+      },
+      {
+        "name": null,
+        "hex": "#ded4ca"
+      },
+      {
+        "name": null,
+        "hex": "#595758"
+      },
+      {
+        "name": null,
+        "hex": "#9e9f91"
+      },
+      {
+        "name": null,
+        "hex": "#94c7f6"
+      },
+      {
+        "name": null,
+        "hex": "#bdafa6"
+      },
+      {
+        "name": null,
+        "hex": "#f397bc"
+      },
+      {
+        "name": null,
+        "hex": "#e1f2ae"
+      },
+      {
+        "name": null,
+        "hex": "#fdb2ac"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p51.jpg",
+    "swatchImage": "/swatches/p51.jpg",
+    "sizeChartImage": "/sizecharts/p51.jpg",
+    "sheetImage": "/sheets/p51.jpg"
+  },
+  {
+    "id": 52,
+    "name": "Washed Cotton Tee",
+    "sku": "ST-NY0023",
+    "price": 28.5,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#f0f0f0"
+      },
+      {
+        "name": null,
+        "hex": "#84828d"
+      },
+      {
+        "name": null,
+        "hex": "#553b62"
+      },
+      {
+        "name": null,
+        "hex": "#ededed"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 6,
+    "image": "/products/p52.jpg",
+    "swatchImage": "/swatches/p52.jpg",
+    "sizeChartImage": "/sizecharts/p52.jpg",
+    "sheetImage": "/sheets/p52.jpg"
+  },
+  {
+    "id": 53,
+    "name": "Washed Cotton Tee",
+    "sku": "CL-A23026",
+    "price": 33.8,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#6c6c6c"
+      },
+      {
+        "name": null,
+        "hex": "#353535"
+      },
+      {
+        "name": null,
+        "hex": "#ee8cc9"
+      },
+      {
+        "name": null,
+        "hex": "#53b29c"
+      },
+      {
+        "name": null,
+        "hex": "#777d61"
+      },
+      {
+        "name": null,
+        "hex": "#d2c6b8"
+      },
+      {
+        "name": null,
+        "hex": "#896a56"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 8,
+    "image": "/products/p53.jpg",
+    "swatchImage": "/swatches/p53.jpg",
+    "sizeChartImage": "/sizecharts/p53.jpg",
+    "sheetImage": "/sheets/p53.jpg"
+  },
+  {
+    "id": 54,
+    "name": "Washed Cotton Tee",
+    "sku": "CL-J26013",
+    "price": 36.9,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#eeeeee"
+      },
+      {
+        "name": null,
+        "hex": "#afa4a8"
+      },
+      {
+        "name": null,
+        "hex": "#979797"
+      },
+      {
+        "name": "khaki",
+        "hex": "#f0e4d6"
+      },
+      {
+        "name": null,
+        "hex": "#adab9c"
+      },
+      {
+        "name": "Gradient black",
+        "hex": "#2e2e2e"
+      },
+      {
+        "name": "purple Gradientrosered",
+        "hex": "#aa7aae"
+      },
+      {
+        "name": null,
+        "hex": "#8ec2fb"
+      },
+      {
+        "name": null,
+        "hex": "#f8a49c"
+      },
+      {
+        "name": null,
+        "hex": "#212121"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      },
+      {
+        "name": null,
+        "hex": "#6caae7"
+      }
+    ],
+    "colorCount": 12,
+    "image": "/products/p54.jpg",
+    "swatchImage": "/swatches/p54.jpg",
+    "sizeChartImage": "/sizecharts/p54.jpg",
+    "sheetImage": "/sheets/p54.jpg"
+  },
+  {
+    "id": 55,
+    "name": "Gradient Cotton Tee",
+    "sku": "CL-J35013",
+    "price": 69.2,
+    "fabric": "100% cotton",
+    "weight": null,
+    "category": "T-Shirt",
+    "categoryLabel": "T-Shirts",
+    "colors": [
+      {
+        "name": null,
+        "hex": "#989a99"
+      },
+      {
+        "name": null,
+        "hex": "#8ec1f8"
+      },
+      {
+        "name": "Gradient Coffee Gradient",
+        "hex": "#bcaea3"
+      },
+      {
+        "name": null,
+        "hex": "#aba99a"
+      },
+      {
+        "name": "Gradient Khaki",
+        "hex": "#e6d8cb"
+      },
+      {
+        "name": "Gradient Black",
+        "hex": "#323232"
+      },
+      {
+        "name": null,
+        "hex": "#ad7db1"
+      },
+      {
+        "name": null,
+        "hex": "#f5aca5"
+      },
+      {
+        "name": "Gradient Orange Gradient",
+        "hex": "#f6aca3"
+      },
+      {
+        "name": null,
+        "hex": "#fcb4da"
+      },
+      {
+        "name": null,
+        "hex": "#242424"
+      }
+    ],
+    "colorCount": 11,
+    "image": "/products/p55.jpg",
+    "swatchImage": "/swatches/p55.jpg",
+    "sizeChartImage": "/sizecharts/p55.jpg",
+    "sheetImage": "/sheets/p55.jpg"
   }
 ]
